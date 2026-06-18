@@ -1,0 +1,22 @@
+<p><a href="/contacts/new">+ Añadir contacto</a></p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Teléfono</th>
+      <th>Email</th>
+      <th>Añadido</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{#each contacts}}
+      <tr>
+        <td><a href="/contacts/{{id}}">{{name}}</a></td>
+        <td>{{defaultValue phone}}</td>
+        <td>{{defaultValue email}}</td>
+        <td>{{formatDate created_at}}</td>
+      </tr>
+    {{/each}}
+  </tbody>
+</table>
